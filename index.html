@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satrix40 Wallet | Balance</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, Helvetica, sans-serif;}
+        body{background:#f4f6f9;color:#333;line-height:1.6;}
+        header{background:#0a1f44;color:#fff;padding:20px 0;}
+        .header-container{width:85%;margin:auto;display:flex;align-items:center;gap:15px;}
+        .logo img{width:55px;height:55px;object-fit:contain;}
+        .logo-wrap{display:flex;align-items:center;gap:15px;}
+        .container{width:85%;margin:50px auto;}
+        .wallet-card{
+            background:#fff;
+            border-radius:14px;
+            padding:50px;
+            box-shadow:0 4px 14px rgba(0,0,0,0.08);
+            text-align:center;
+        }
+        .wallet-card h2{color:#0a1f44;margin-bottom:10px;font-size:32px;}
+        .wallet-card .owner{font-size:20px;margin-bottom:25px;color:#555;font-weight:bold;}
+        .balance-box{
+            background:#0a1f44;
+            color:#fff;
+            border-radius:12px;
+            padding:30px;
+            max-width:500px;
+            margin:0 auto 25px;
+        }
+        .balance-box h3{font-size:20px;margin-bottom:12px;}
+        .amount{font-size:48px;font-weight:bold;color:#00bcd4;}
+        .wallet-btn{
+            display:inline-block;
+            margin-top:15px;
+            padding:14px 32px;
+            background:#0a1f44;
+            color:#fff;
+            text-decoration:none;
+            border-radius:30px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+        .wallet-btn:hover{background:#00bcd4;}
+        footer{background:#0a1f44;color:#fff;text-align:center;padding:18px;margin-top:60px;}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo-wrap">
+                <div class="logo">
+                <img src="images/logo.jpg" alt="Satrix40 Logo">
+                    
+                </div>
+                <h1>Satrix40 Wallet</h1>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="wallet-card">
+            <h2>Wallet Balance</h2>
+            <p class="owner">Miss Fikeleph</p>
+
+            <div class="balance-box">
+                <h3>Available Balance</h3>
+                <div class="amount">R 125,000.00</div>
+            </div>
+
+            <div style="display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-top:15px;">
+                <a href="deposit.html" class="wallet-btn">Deposit</a>
+                <a href="withdraw.html" class="wallet-btn">Withdraw</a>
+                <a href="top up.html" class="wallet-btn">Top Up</a>
+            </div>
+            <a href="#" class="wallet-btn" style="margin-top:25px;">View Full Wallet</a>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Satrix40. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
